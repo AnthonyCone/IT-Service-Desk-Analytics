@@ -14,13 +14,13 @@ I started by answering business questions in SQL, then used Power BI to turn tho
 
 ### Executive Overview
 
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](executive_overview.png)
 
 This page provides a high-level view of ticket volume, resolution performance, outstanding tickets, and SLA compliance. It also includes a daily ticket trend with a seven-day rolling average, a breakdown of ticket categories and statuses, and a comparison of resolved and unresolved tickets across departments.
 
 ### SLA & Team Performance
 
-![SLA and Team Performance](screenshots/sla_performance.png)
+![SLA and Team Performance](sla_performance.png)
 
 This page takes a closer look at service quality. It compares each team's SLA compliance against the assumed performance target, compares actual resolution times with SLA targets by priority, and provides a detailed team performance matrix with conditional formatting.
 
