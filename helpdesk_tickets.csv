@@ -1,0 +1,501 @@
+ticket_id,opened_at,department,category,priority,status,assigned_team,resolved_at,sla_hours
+1,2026-09-20 08:00,Sales,Account Access,Low,Resolved,Service Desk,2026-09-22 00:28,72
+2,2026-09-16 04:00,Operations,Account Access,Low,Resolved,Service Desk,2026-09-16 08:05,72
+3,2026-11-11 22:00,Finance,Software,High,Resolved,Service Desk,2026-11-12 21:27,8
+4,2026-10-29 09:00,Finance,Account Access,Medium,Resolved,Service Desk,2026-10-29 10:28,24
+5,2026-10-30 00:00,Operations,Network,Medium,Resolved,Network Operations,2026-10-31 10:35,24
+6,2026-10-21 08:00,Customer Support,Software,High,Resolved,Service Desk,2026-10-21 14:23,8
+7,2026-10-10 05:00,Customer Support,Security,Critical,Resolved,Security Operations,2026-10-10 06:45,4
+8,2026-11-02 14:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-11-03 10:42,24
+9,2026-09-30 12:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-09-30 13:01,24
+10,2026-09-10 21:00,Finance,Account Access,Medium,Resolved,Service Desk,2026-09-11 01:54,24
+11,2026-11-25 12:00,Operations,Email,Medium,Resolved,Service Desk,2026-11-25 13:34,24
+12,2026-10-16 04:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-10-16 18:22,24
+13,2026-09-20 01:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-20 02:15,24
+14,2026-11-20 05:00,Operations,Security,Critical,Resolved,Security Operations,2026-11-20 12:44,4
+15,2026-10-16 20:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-10-18 07:42,24
+16,2026-09-19 11:00,Customer Support,Account Access,Medium,Resolved,Service Desk,2026-09-19 13:40,24
+17,2026-09-01 10:00,Operations,Hardware,Low,Resolved,Desktop Support,2026-09-01 22:00,72
+18,2026-09-14 18:00,Sales,Hardware,Low,Resolved,Desktop Support,2026-09-16 04:31,72
+19,2026-11-21 10:00,IT,Account Access,Medium,Resolved,Service Desk,2026-11-21 17:39,24
+20,2026-10-24 12:00,Operations,Software,Medium,Open,Service Desk,,24
+21,2026-09-12 06:00,Finance,Software,Low,Resolved,Service Desk,2026-09-12 07:16,72
+22,2026-10-10 09:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-10-10 09:59,24
+23,2026-09-23 21:00,Customer Support,Email,Medium,Resolved,Service Desk,2026-09-24 00:43,24
+24,2026-09-17 10:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-09-19 09:02,24
+25,2026-09-18 03:00,Sales,Network,High,Resolved,Network Operations,2026-09-18 05:32,8
+26,2026-09-25 06:00,Operations,Account Access,Low,Open,Service Desk,,72
+27,2026-09-18 01:00,Sales,Security,Critical,In Progress,Security Operations,,4
+28,2026-10-07 19:00,Customer Support,Email,Low,Resolved,Service Desk,2026-10-07 19:30,72
+29,2026-11-17 23:00,Finance,Software,Medium,Resolved,Service Desk,2026-11-18 09:02,24
+30,2026-10-03 17:00,Finance,Security,High,Resolved,Security Operations,2026-10-03 22:45,8
+31,2026-11-21 16:00,Operations,Email,Low,In Progress,Service Desk,,72
+32,2026-09-12 22:00,Human Resources,Account Access,Low,Open,Service Desk,,72
+33,2026-09-15 07:00,Operations,Software,Medium,In Progress,Service Desk,,24
+34,2026-10-12 01:00,Finance,Account Access,Medium,Resolved,Service Desk,2026-10-12 03:14,24
+35,2026-10-07 17:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-10-07 18:07,24
+36,2026-11-15 02:00,Customer Support,Software,Medium,In Progress,Service Desk,,24
+37,2026-09-19 00:00,IT,Account Access,Low,Resolved,Service Desk,2026-09-19 03:09,72
+38,2026-10-07 06:00,Customer Support,Account Access,Medium,Resolved,Service Desk,2026-10-07 07:38,24
+39,2026-09-10 00:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-09-12 02:41,24
+40,2026-10-16 00:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-10-16 21:38,24
+41,2026-09-07 11:00,Customer Support,Software,Low,Resolved,Service Desk,2026-09-08 06:08,72
+42,2026-10-13 22:00,Human Resources,Hardware,Medium,Resolved,Desktop Support,2026-10-15 11:14,24
+43,2026-09-29 01:00,IT,Network,High,Resolved,Network Operations,2026-09-29 14:22,8
+44,2026-11-10 14:00,Customer Support,Email,High,Resolved,Service Desk,2026-11-10 19:04,8
+45,2026-09-07 22:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-09-07 22:19,8
+46,2026-10-10 04:00,Finance,Software,Medium,Resolved,Service Desk,2026-10-10 07:40,24
+47,2026-10-27 20:00,IT,Account Access,Critical,Resolved,Service Desk,2026-10-27 22:47,4
+48,2026-09-19 20:00,Operations,Hardware,High,Resolved,Desktop Support,2026-09-20 21:08,8
+49,2026-09-08 21:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-09-09 03:00,8
+50,2026-10-04 23:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-10-04 23:16,24
+51,2026-10-22 14:00,Operations,Software,Medium,Resolved,Service Desk,2026-10-22 20:42,24
+52,2026-11-05 00:00,Human Resources,Email,Medium,Resolved,Service Desk,2026-11-05 02:11,24
+53,2026-10-26 07:00,Operations,Hardware,Low,Resolved,Desktop Support,2026-10-27 05:29,72
+54,2026-10-28 12:00,Sales,Email,Low,Resolved,Service Desk,2026-10-28 22:04,72
+55,2026-09-09 05:00,Finance,Hardware,High,Resolved,Desktop Support,2026-09-09 12:43,8
+56,2026-10-04 12:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-10-05 14:49,24
+57,2026-11-28 17:00,Operations,Software,High,Resolved,Service Desk,2026-11-28 18:28,8
+58,2026-10-25 11:00,IT,Email,Medium,Resolved,Service Desk,2026-10-25 15:11,24
+59,2026-11-16 10:00,Customer Support,Network,Medium,Resolved,Network Operations,2026-11-16 13:12,24
+60,2026-11-29 07:00,Operations,Account Access,Medium,Open,Service Desk,,24
+61,2026-09-15 02:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-15 02:36,24
+62,2026-11-19 20:00,Operations,Account Access,Medium,Open,Service Desk,,24
+63,2026-11-05 06:00,Operations,Email,Medium,Resolved,Service Desk,2026-11-05 11:03,24
+64,2026-10-08 23:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-10-09 06:49,24
+65,2026-09-29 12:00,Customer Support,Email,Critical,Resolved,Service Desk,2026-09-29 22:09,4
+66,2026-09-05 23:00,Sales,Hardware,High,Resolved,Desktop Support,2026-09-06 05:18,8
+67,2026-11-17 22:00,Finance,Network,Medium,Resolved,Network Operations,2026-11-18 18:37,24
+68,2026-09-15 07:00,Operations,Network,Low,In Progress,Network Operations,,72
+69,2026-09-08 04:00,Customer Support,Email,Low,Resolved,Service Desk,2026-09-08 06:56,72
+70,2026-09-20 20:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-09-20 20:30,24
+71,2026-09-20 21:00,Customer Support,Account Access,Medium,Resolved,Service Desk,2026-09-21 07:23,24
+72,2026-11-04 09:00,Operations,Network,Low,Resolved,Network Operations,2026-11-05 02:38,72
+73,2026-10-22 19:00,Customer Support,Software,Low,In Progress,Service Desk,,72
+74,2026-11-13 10:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-11-13 11:33,24
+75,2026-11-14 07:00,IT,Software,High,Resolved,Service Desk,2026-11-14 10:02,8
+76,2026-10-17 10:00,Human Resources,Email,High,Resolved,Service Desk,2026-10-17 21:02,8
+77,2026-10-26 08:00,Customer Support,Network,Low,Open,Network Operations,,72
+78,2026-11-05 00:00,Finance,Software,Medium,Resolved,Service Desk,2026-11-05 04:22,24
+79,2026-10-19 01:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-10-19 13:06,24
+80,2026-10-12 08:00,Human Resources,Software,Medium,Resolved,Service Desk,2026-10-12 10:34,24
+81,2026-10-12 20:00,Finance,Software,Medium,Resolved,Service Desk,2026-10-12 23:43,24
+82,2026-10-27 18:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-10-28 19:24,24
+83,2026-10-02 22:00,Sales,Network,Medium,Resolved,Network Operations,2026-10-04 02:38,24
+84,2026-09-18 11:00,Customer Support,Account Access,Medium,Resolved,Service Desk,2026-09-18 13:57,24
+85,2026-09-09 02:00,IT,Software,Medium,Resolved,Service Desk,2026-09-09 21:31,24
+86,2026-09-03 10:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-03 22:14,24
+87,2026-11-08 17:00,Operations,Software,Medium,Resolved,Service Desk,2026-11-08 19:26,24
+88,2026-11-11 08:00,Operations,Network,Low,Resolved,Network Operations,2026-11-11 20:07,72
+89,2026-11-13 12:00,Finance,Software,Medium,Resolved,Service Desk,2026-11-13 13:30,24
+90,2026-09-28 03:00,Finance,Software,Low,Resolved,Service Desk,2026-09-28 18:02,72
+91,2026-09-06 21:00,Finance,Software,Medium,Resolved,Service Desk,2026-09-07 17:58,24
+92,2026-10-05 02:00,Operations,Software,Medium,Open,Service Desk,,24
+93,2026-10-20 14:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-10-20 20:42,24
+94,2026-11-15 01:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-11-15 02:17,24
+95,2026-09-04 20:00,IT,Software,Low,Resolved,Service Desk,2026-09-05 14:29,72
+96,2026-11-15 19:00,Customer Support,Account Access,Medium,Resolved,Service Desk,2026-11-15 20:58,24
+97,2026-10-30 17:00,Operations,Hardware,Low,Resolved,Desktop Support,2026-10-31 08:47,72
+98,2026-11-08 16:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-11-08 20:21,24
+99,2026-09-01 12:00,Human Resources,Software,Medium,Resolved,Service Desk,2026-09-01 14:23,24
+100,2026-11-15 18:00,Customer Support,Account Access,Medium,Open,Service Desk,,24
+101,2026-09-22 01:00,Sales,Software,High,Resolved,Service Desk,2026-09-22 04:43,8
+102,2026-09-20 16:00,Operations,Account Access,High,Resolved,Service Desk,2026-09-20 19:05,8
+103,2026-10-17 23:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-10-18 06:20,24
+104,2026-11-27 01:00,Customer Support,Account Access,Low,Open,Service Desk,,72
+105,2026-11-26 23:00,Finance,Account Access,Medium,In Progress,Service Desk,,24
+106,2026-09-26 16:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-26 16:46,24
+107,2026-10-03 12:00,IT,Account Access,Medium,Resolved,Service Desk,2026-10-03 13:37,24
+108,2026-11-21 01:00,Customer Support,Network,Medium,Open,Network Operations,,24
+109,2026-11-26 01:00,IT,Hardware,Low,In Progress,Desktop Support,,72
+110,2026-11-08 04:00,Human Resources,Email,High,Resolved,Service Desk,2026-11-08 06:15,8
+111,2026-11-23 14:00,Customer Support,Account Access,Low,Open,Service Desk,,72
+112,2026-09-18 03:00,Customer Support,Software,Low,Resolved,Service Desk,2026-09-18 09:12,72
+113,2026-11-01 12:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-11-01 15:33,24
+114,2026-09-14 19:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-15 12:54,24
+115,2026-10-14 16:00,Operations,Software,High,Resolved,Service Desk,2026-10-14 18:06,8
+116,2026-09-13 22:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-14 10:43,24
+117,2026-10-22 21:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-10-23 16:46,24
+118,2026-10-21 17:00,Sales,Network,Medium,Resolved,Network Operations,2026-10-26 06:10,24
+119,2026-10-20 04:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-10-20 04:46,8
+120,2026-09-24 16:00,Human Resources,Email,Medium,Resolved,Service Desk,2026-09-24 19:11,24
+121,2026-09-23 18:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-23 18:33,24
+122,2026-11-02 18:00,Operations,Email,High,Resolved,Service Desk,2026-11-03 02:20,8
+123,2026-10-21 16:00,Customer Support,Hardware,Low,In Progress,Desktop Support,,72
+124,2026-11-08 03:00,IT,Network,Medium,Resolved,Network Operations,2026-11-08 10:59,24
+125,2026-10-16 01:00,Operations,Network,High,Resolved,Network Operations,2026-10-17 08:16,8
+126,2026-10-09 02:00,Human Resources,Software,Medium,Resolved,Service Desk,2026-10-09 09:54,24
+127,2026-09-09 01:00,IT,Account Access,Medium,Resolved,Service Desk,2026-09-09 02:35,24
+128,2026-11-11 20:00,Operations,Network,High,Resolved,Network Operations,2026-11-13 02:52,8
+129,2026-10-19 01:00,Sales,Hardware,Medium,In Progress,Desktop Support,,24
+130,2026-11-01 13:00,Sales,Account Access,Critical,In Progress,Service Desk,,4
+131,2026-10-07 12:00,Human Resources,Software,Low,Resolved,Service Desk,2026-10-07 17:12,72
+132,2026-10-06 08:00,Sales,Network,Low,Resolved,Network Operations,2026-10-07 18:21,72
+133,2026-09-26 12:00,Customer Support,Software,Medium,In Progress,Service Desk,,24
+134,2026-09-05 17:00,Sales,Hardware,High,Resolved,Desktop Support,2026-09-05 20:56,8
+135,2026-09-20 17:00,Customer Support,Hardware,High,Resolved,Desktop Support,2026-09-20 20:07,8
+136,2026-09-08 17:00,Customer Support,Email,Medium,Resolved,Service Desk,2026-09-08 22:05,24
+137,2026-11-22 01:00,Customer Support,Hardware,Low,Open,Desktop Support,,72
+138,2026-10-26 07:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-10-26 09:15,24
+139,2026-10-21 15:00,Operations,Software,Low,Resolved,Service Desk,2026-10-23 10:37,72
+140,2026-10-08 00:00,Operations,Email,Medium,Resolved,Service Desk,2026-10-08 02:10,24
+141,2026-10-24 16:00,Operations,Software,Medium,Resolved,Service Desk,2026-10-25 10:52,24
+142,2026-10-27 14:00,Human Resources,Hardware,High,In Progress,Desktop Support,,8
+143,2026-09-10 02:00,IT,Software,Medium,Resolved,Service Desk,2026-09-10 03:32,24
+144,2026-10-09 14:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-10-09 23:25,24
+145,2026-11-13 13:00,Customer Support,Security,Critical,Resolved,Security Operations,2026-11-13 16:10,4
+146,2026-10-16 23:00,Sales,Account Access,Medium,Open,Service Desk,,24
+147,2026-09-25 18:00,Operations,Hardware,Low,Resolved,Desktop Support,2026-09-26 03:26,72
+148,2026-10-29 12:00,Sales,Account Access,Medium,In Progress,Service Desk,,24
+149,2026-09-27 21:00,Sales,Software,Medium,Resolved,Service Desk,2026-09-28 07:01,24
+150,2026-11-15 18:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-11-15 18:17,24
+151,2026-11-23 09:00,Operations,Account Access,Low,In Progress,Service Desk,,72
+152,2026-09-21 19:00,Sales,Network,Low,Resolved,Network Operations,2026-09-22 22:12,72
+153,2026-10-31 18:00,Sales,Email,Low,Resolved,Service Desk,2026-11-01 01:29,72
+154,2026-11-11 14:00,Finance,Hardware,Critical,Resolved,Desktop Support,2026-11-12 18:58,4
+155,2026-11-02 02:00,Sales,Email,Low,Resolved,Service Desk,2026-11-02 07:58,72
+156,2026-10-24 06:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-10-24 08:23,8
+157,2026-10-04 10:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-10-05 15:23,24
+158,2026-09-26 07:00,Finance,Account Access,Low,Resolved,Service Desk,2026-09-26 11:08,72
+159,2026-11-16 22:00,Human Resources,Email,Medium,In Progress,Service Desk,,24
+160,2026-11-20 08:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-11-20 10:02,24
+161,2026-11-17 11:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-11-18 06:15,24
+162,2026-09-08 08:00,Operations,Network,Medium,Resolved,Network Operations,2026-09-08 17:33,24
+163,2026-09-11 21:00,Operations,Network,High,In Progress,Network Operations,,8
+164,2026-09-08 00:00,Finance,Hardware,Medium,Resolved,Desktop Support,2026-09-08 06:11,24
+165,2026-10-19 14:00,Operations,Network,Medium,Resolved,Network Operations,2026-10-20 03:47,24
+166,2026-10-27 14:00,Sales,Software,Medium,Resolved,Service Desk,2026-10-31 09:29,24
+167,2026-09-26 23:00,Finance,Software,Low,Resolved,Service Desk,2026-09-27 04:26,72
+168,2026-09-15 19:00,Finance,Hardware,High,Resolved,Desktop Support,2026-09-18 03:54,8
+169,2026-11-30 04:00,Sales,Software,Medium,Resolved,Service Desk,2026-11-30 05:59,24
+170,2026-10-04 02:00,Finance,Account Access,Low,Resolved,Service Desk,2026-10-04 02:54,72
+171,2026-09-23 16:00,Operations,Account Access,Low,Resolved,Service Desk,2026-09-24 14:36,72
+172,2026-11-15 00:00,Sales,Hardware,Medium,In Progress,Desktop Support,,24
+173,2026-11-16 22:00,Finance,Account Access,Critical,Resolved,Service Desk,2026-11-17 00:16,4
+174,2026-11-15 12:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-11-15 15:32,24
+175,2026-10-14 00:00,Sales,Hardware,Medium,In Progress,Desktop Support,,24
+176,2026-09-22 14:00,Finance,Network,Medium,Open,Network Operations,,24
+177,2026-10-09 05:00,Customer Support,Email,High,Resolved,Service Desk,2026-10-09 07:17,8
+178,2026-11-06 05:00,IT,Hardware,Low,In Progress,Desktop Support,,72
+179,2026-09-26 06:00,Sales,Account Access,High,Resolved,Service Desk,2026-09-26 06:15,8
+180,2026-11-16 21:00,Human Resources,Email,Low,Resolved,Service Desk,2026-11-17 04:37,72
+181,2026-10-20 12:00,Finance,Account Access,Low,Resolved,Service Desk,2026-10-20 15:28,72
+182,2026-11-25 15:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-11-25 15:43,24
+183,2026-10-31 13:00,Finance,Hardware,Medium,Resolved,Desktop Support,2026-11-01 05:21,24
+184,2026-11-26 23:00,Operations,Hardware,Medium,Open,Desktop Support,,24
+185,2026-09-19 00:00,Customer Support,Network,Medium,Resolved,Network Operations,2026-09-19 14:57,24
+186,2026-10-01 05:00,Customer Support,Software,Critical,Resolved,Service Desk,2026-10-01 06:39,4
+187,2026-11-18 10:00,Sales,Account Access,High,Open,Service Desk,,8
+188,2026-11-08 07:00,IT,Software,Low,Resolved,Service Desk,2026-11-08 10:50,72
+189,2026-09-09 11:00,Customer Support,Hardware,Low,Resolved,Desktop Support,2026-09-11 22:56,72
+190,2026-10-03 05:00,Operations,Software,High,Resolved,Service Desk,2026-10-04 08:11,8
+191,2026-09-14 19:00,Operations,Security,Medium,Resolved,Security Operations,2026-09-14 20:54,24
+192,2026-10-21 18:00,Finance,Software,Medium,Resolved,Service Desk,2026-10-21 22:40,24
+193,2026-10-31 12:00,Human Resources,Hardware,Medium,Resolved,Desktop Support,2026-10-31 22:58,24
+194,2026-09-28 15:00,IT,Account Access,Medium,Resolved,Service Desk,2026-09-28 19:06,24
+195,2026-11-05 16:00,IT,Account Access,Low,Resolved,Service Desk,2026-11-05 17:55,72
+196,2026-09-14 10:00,Operations,Software,Medium,Resolved,Service Desk,2026-09-14 13:47,24
+197,2026-10-03 02:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-10-03 09:24,24
+198,2026-10-20 01:00,Human Resources,Security,Medium,Resolved,Security Operations,2026-10-20 11:41,24
+199,2026-10-20 21:00,Customer Support,Email,Medium,Open,Service Desk,,24
+200,2026-11-27 03:00,Finance,Security,Critical,Resolved,Security Operations,2026-11-27 05:28,4
+201,2026-11-03 07:00,Operations,Security,Medium,Open,Security Operations,,24
+202,2026-11-22 00:00,Operations,Network,High,Resolved,Network Operations,2026-11-22 05:49,8
+203,2026-10-30 03:00,Sales,Network,Medium,Resolved,Network Operations,2026-10-30 19:30,24
+204,2026-11-26 03:00,Customer Support,Account Access,Low,Resolved,Service Desk,2026-11-26 04:15,72
+205,2026-10-09 19:00,Finance,Email,High,Resolved,Service Desk,2026-10-09 19:59,8
+206,2026-10-18 04:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-10-18 04:23,24
+207,2026-10-28 22:00,Customer Support,Software,High,Resolved,Service Desk,2026-10-29 04:26,8
+208,2026-11-11 10:00,Human Resources,Account Access,High,Resolved,Service Desk,2026-11-11 12:05,8
+209,2026-10-13 03:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-10-13 04:40,24
+210,2026-11-22 23:00,Operations,Hardware,Low,In Progress,Desktop Support,,72
+211,2026-11-03 13:00,Operations,Account Access,Low,Resolved,Service Desk,2026-11-03 15:33,72
+212,2026-09-09 23:00,Finance,Hardware,Medium,Resolved,Desktop Support,2026-09-11 05:28,24
+213,2026-10-27 05:00,IT,Network,Low,Resolved,Network Operations,2026-10-29 04:51,72
+214,2026-09-16 16:00,IT,Software,Critical,Resolved,Service Desk,2026-09-16 18:20,4
+215,2026-11-24 19:00,Operations,Email,Medium,Resolved,Service Desk,2026-11-24 20:47,24
+216,2026-11-02 18:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-11-02 22:55,24
+217,2026-09-13 21:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-14 22:08,24
+218,2026-09-23 07:00,IT,Hardware,High,Resolved,Desktop Support,2026-09-23 11:09,8
+219,2026-11-25 16:00,Sales,Account Access,Medium,In Progress,Service Desk,,24
+220,2026-11-28 07:00,Sales,Email,Medium,Resolved,Service Desk,2026-11-28 20:22,24
+221,2026-10-28 17:00,Operations,Software,Medium,Resolved,Service Desk,2026-10-28 22:45,24
+222,2026-10-27 20:00,Human Resources,Security,High,Resolved,Security Operations,2026-10-28 08:10,8
+223,2026-09-05 21:00,Operations,Account Access,Medium,In Progress,Service Desk,,24
+224,2026-09-10 02:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-09-10 05:50,24
+225,2026-10-12 16:00,Sales,Email,Low,Resolved,Service Desk,2026-10-12 19:55,72
+226,2026-10-06 03:00,Operations,Network,High,Resolved,Network Operations,2026-10-06 14:18,8
+227,2026-09-24 21:00,Operations,Software,Critical,Resolved,Service Desk,2026-09-24 23:36,4
+228,2026-10-31 19:00,Human Resources,Email,Medium,Resolved,Service Desk,2026-10-31 20:54,24
+229,2026-10-13 09:00,Finance,Account Access,High,In Progress,Service Desk,,8
+230,2026-11-23 18:00,Finance,Hardware,High,In Progress,Desktop Support,,8
+231,2026-11-05 03:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-11-06 04:03,24
+232,2026-10-17 14:00,IT,Software,Low,Resolved,Service Desk,2026-10-18 00:08,72
+233,2026-10-09 20:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-10-10 02:30,24
+234,2026-11-21 12:00,Operations,Account Access,Critical,Resolved,Service Desk,2026-11-22 01:14,4
+235,2026-09-16 14:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-09-16 14:53,24
+236,2026-09-07 12:00,IT,Hardware,Medium,In Progress,Desktop Support,,24
+237,2026-10-28 12:00,Finance,Security,High,Resolved,Security Operations,2026-10-28 15:31,8
+238,2026-09-20 13:00,Finance,Network,Medium,Resolved,Network Operations,2026-09-20 16:02,24
+239,2026-10-21 16:00,Operations,Network,Low,Resolved,Network Operations,2026-10-22 06:23,72
+240,2026-09-17 14:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-17 15:12,24
+241,2026-10-16 21:00,IT,Account Access,Medium,Resolved,Service Desk,2026-10-17 01:31,24
+242,2026-09-11 22:00,Human Resources,Hardware,Low,Resolved,Desktop Support,2026-09-15 12:53,72
+243,2026-10-21 16:00,Operations,Account Access,High,Resolved,Service Desk,2026-10-21 16:45,8
+244,2026-11-20 16:00,Customer Support,Network,High,Open,Network Operations,,8
+245,2026-09-15 07:00,Operations,Software,Medium,Open,Service Desk,,24
+246,2026-09-26 21:00,Sales,Email,Medium,Resolved,Service Desk,2026-09-27 04:59,24
+247,2026-11-27 10:00,Operations,Account Access,Low,Resolved,Service Desk,2026-11-27 13:33,72
+248,2026-10-23 22:00,Customer Support,Hardware,High,Resolved,Desktop Support,2026-10-24 10:52,8
+249,2026-10-30 03:00,Customer Support,Software,Low,Open,Service Desk,,72
+250,2026-10-20 07:00,Operations,Network,Medium,In Progress,Network Operations,,24
+251,2026-11-05 14:00,Operations,Email,Medium,Resolved,Service Desk,2026-11-05 17:17,24
+252,2026-10-09 08:00,Customer Support,Network,Critical,Resolved,Network Operations,2026-10-09 17:18,4
+253,2026-11-05 01:00,Customer Support,Account Access,Medium,Resolved,Service Desk,2026-11-05 02:08,24
+254,2026-09-04 00:00,Finance,Account Access,Medium,Resolved,Service Desk,2026-09-04 17:56,24
+255,2026-10-13 02:00,Customer Support,Hardware,Low,Resolved,Desktop Support,2026-10-13 23:11,72
+256,2026-10-25 18:00,Operations,Network,High,Resolved,Network Operations,2026-10-26 01:57,8
+257,2026-10-18 07:00,Sales,Email,High,Open,Service Desk,,8
+258,2026-11-24 22:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-11-25 15:06,24
+259,2026-11-10 00:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-11-11 09:52,24
+260,2026-09-25 23:00,Customer Support,Email,Medium,In Progress,Service Desk,,24
+261,2026-10-12 18:00,Finance,Hardware,Low,Resolved,Desktop Support,2026-10-13 07:21,72
+262,2026-10-03 20:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-10-04 19:10,24
+263,2026-10-08 08:00,Operations,Email,Medium,In Progress,Service Desk,,24
+264,2026-10-06 05:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-10-06 06:43,24
+265,2026-10-23 23:00,Finance,Software,Medium,Resolved,Service Desk,2026-10-25 01:19,24
+266,2026-10-25 23:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-10-26 07:49,24
+267,2026-10-15 20:00,Operations,Software,Medium,Resolved,Service Desk,2026-10-15 23:09,24
+268,2026-10-13 06:00,Operations,Software,Medium,Resolved,Service Desk,2026-10-13 15:26,24
+269,2026-09-30 01:00,Customer Support,Hardware,Low,Resolved,Desktop Support,2026-10-01 03:46,72
+270,2026-09-14 00:00,IT,Software,Medium,Resolved,Service Desk,2026-09-14 12:24,24
+271,2026-09-27 02:00,Sales,Software,Medium,Resolved,Service Desk,2026-09-27 14:11,24
+272,2026-11-22 19:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-11-22 21:10,24
+273,2026-11-26 01:00,Customer Support,Software,High,In Progress,Service Desk,,8
+274,2026-11-30 04:00,Finance,Hardware,High,In Progress,Desktop Support,,8
+275,2026-10-12 20:00,IT,Account Access,Medium,Resolved,Service Desk,2026-10-13 07:43,24
+276,2026-09-06 17:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-09-07 08:00,24
+277,2026-10-27 20:00,Operations,Email,Low,Resolved,Service Desk,2026-10-28 01:22,72
+278,2026-09-14 00:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-09-14 00:57,24
+279,2026-11-06 17:00,Human Resources,Software,Medium,Resolved,Service Desk,2026-11-07 20:32,24
+280,2026-09-14 17:00,Operations,Security,Medium,Resolved,Security Operations,2026-09-15 04:33,24
+281,2026-11-08 00:00,IT,Hardware,Medium,Resolved,Desktop Support,2026-11-08 13:31,24
+282,2026-11-04 09:00,Operations,Software,Medium,Resolved,Service Desk,2026-11-05 00:38,24
+283,2026-09-13 21:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-14 00:33,24
+284,2026-09-19 12:00,Sales,Email,Medium,Resolved,Service Desk,2026-09-19 15:06,24
+285,2026-11-27 18:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-11-27 20:32,24
+286,2026-11-06 01:00,Sales,Hardware,High,Resolved,Desktop Support,2026-11-06 05:41,8
+287,2026-11-05 07:00,Sales,Account Access,Low,Resolved,Service Desk,2026-11-05 08:19,72
+288,2026-10-22 11:00,Operations,Account Access,Low,Resolved,Service Desk,2026-10-22 15:37,72
+289,2026-10-04 16:00,Operations,Account Access,Low,Resolved,Service Desk,2026-10-04 22:52,72
+290,2026-10-27 13:00,Operations,Hardware,High,Resolved,Desktop Support,2026-10-28 03:01,8
+291,2026-10-05 14:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-10-05 19:40,24
+292,2026-10-12 16:00,Finance,Account Access,High,Resolved,Service Desk,2026-10-12 19:37,8
+293,2026-10-02 00:00,Human Resources,Software,High,Resolved,Service Desk,2026-10-02 08:14,8
+294,2026-10-21 01:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-10-21 03:05,8
+295,2026-10-23 00:00,Finance,Software,Medium,Resolved,Service Desk,2026-10-23 05:40,24
+296,2026-11-26 19:00,IT,Email,Medium,Resolved,Service Desk,2026-11-27 09:00,24
+297,2026-09-15 20:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-15 23:03,24
+298,2026-11-08 12:00,IT,Hardware,High,Resolved,Desktop Support,2026-11-08 16:51,8
+299,2026-11-28 20:00,Operations,Software,Low,Resolved,Service Desk,2026-11-29 02:58,72
+300,2026-11-25 17:00,Sales,Security,High,Resolved,Security Operations,2026-11-26 20:44,8
+301,2026-10-30 18:00,Finance,Hardware,Low,Resolved,Desktop Support,2026-10-31 13:36,72
+302,2026-11-17 13:00,Finance,Account Access,High,Resolved,Service Desk,2026-11-17 20:33,8
+303,2026-09-29 09:00,IT,Network,Medium,Resolved,Network Operations,2026-09-29 15:11,24
+304,2026-11-19 04:00,Finance,Hardware,Low,Resolved,Desktop Support,2026-11-19 22:44,72
+305,2026-10-05 00:00,Operations,Hardware,Low,Resolved,Desktop Support,2026-10-05 06:12,72
+306,2026-09-12 00:00,Operations,Network,Medium,Resolved,Network Operations,2026-09-12 05:44,24
+307,2026-11-23 20:00,Operations,Software,Medium,Resolved,Service Desk,2026-11-24 03:27,24
+308,2026-11-18 11:00,Human Resources,Network,Medium,Resolved,Network Operations,2026-11-18 23:16,24
+309,2026-09-24 04:00,Finance,Account Access,Low,Resolved,Service Desk,2026-09-24 05:05,72
+310,2026-09-24 20:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-25 03:55,24
+311,2026-10-20 15:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-10-21 00:13,24
+312,2026-11-24 19:00,Operations,Software,Medium,Resolved,Service Desk,2026-11-24 20:43,24
+313,2026-10-08 23:00,Finance,Account Access,Medium,Resolved,Service Desk,2026-10-09 00:32,24
+314,2026-11-24 20:00,Operations,Account Access,Low,Open,Service Desk,,72
+315,2026-09-08 10:00,Customer Support,Hardware,Low,Resolved,Desktop Support,2026-09-11 01:45,72
+316,2026-10-13 13:00,Finance,Security,High,Resolved,Security Operations,2026-10-13 22:25,8
+317,2026-09-21 08:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-09-21 08:39,8
+318,2026-11-13 09:00,Sales,Account Access,Low,Resolved,Service Desk,2026-11-13 09:56,72
+319,2026-10-19 07:00,Operations,Account Access,Critical,Resolved,Service Desk,2026-10-19 19:04,4
+320,2026-11-28 03:00,IT,Software,Low,In Progress,Service Desk,,72
+321,2026-10-13 13:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-10-13 16:09,24
+322,2026-11-17 11:00,Sales,Network,Medium,Resolved,Network Operations,2026-11-19 00:57,24
+323,2026-11-03 07:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-11-08 15:08,24
+324,2026-11-08 05:00,Finance,Hardware,Low,Resolved,Desktop Support,2026-11-10 04:07,72
+325,2026-09-23 14:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-25 01:19,24
+326,2026-09-22 12:00,IT,Account Access,Medium,In Progress,Service Desk,,24
+327,2026-10-18 02:00,Sales,Hardware,Low,Resolved,Desktop Support,2026-10-19 05:08,72
+328,2026-10-23 11:00,Customer Support,Network,Medium,Resolved,Network Operations,2026-10-23 15:19,24
+329,2026-09-14 15:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-15 02:26,24
+330,2026-11-12 09:00,Human Resources,Hardware,Low,Resolved,Desktop Support,2026-11-13 21:37,72
+331,2026-11-03 01:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-11-03 01:26,8
+332,2026-09-02 18:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-09-02 20:48,24
+333,2026-10-08 09:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-10-08 10:24,24
+334,2026-10-18 14:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-10-18 18:19,24
+335,2026-11-27 07:00,Sales,Hardware,Medium,Open,Desktop Support,,24
+336,2026-11-06 04:00,Sales,Software,Medium,Resolved,Service Desk,2026-11-07 03:26,24
+337,2026-11-02 16:00,Operations,Account Access,Medium,In Progress,Service Desk,,24
+338,2026-09-03 16:00,Finance,Account Access,Low,Resolved,Service Desk,2026-09-03 18:53,72
+339,2026-11-25 20:00,Customer Support,Hardware,Medium,Open,Desktop Support,,24
+340,2026-09-15 14:00,Finance,Software,Low,Resolved,Service Desk,2026-09-15 23:16,72
+341,2026-09-12 14:00,Finance,Hardware,High,Resolved,Desktop Support,2026-09-12 16:14,8
+342,2026-09-10 17:00,Finance,Network,Medium,Resolved,Network Operations,2026-09-12 00:07,24
+343,2026-09-29 07:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-29 15:02,24
+344,2026-10-17 04:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-10-17 05:11,8
+345,2026-10-16 05:00,Customer Support,Software,Low,Resolved,Service Desk,2026-10-16 10:20,72
+346,2026-09-29 19:00,Operations,Account Access,Low,Resolved,Service Desk,2026-09-29 23:29,72
+347,2026-11-27 04:00,Sales,Email,Low,Resolved,Service Desk,2026-11-27 04:21,72
+348,2026-10-01 21:00,IT,Email,Medium,Open,Service Desk,,24
+349,2026-10-26 06:00,Finance,Email,Medium,Resolved,Service Desk,2026-10-26 10:34,24
+350,2026-09-10 07:00,Sales,Network,Critical,In Progress,Network Operations,,4
+351,2026-10-19 12:00,Customer Support,Account Access,Low,Resolved,Service Desk,2026-10-19 14:04,72
+352,2026-10-23 04:00,Customer Support,Account Access,Medium,In Progress,Service Desk,,24
+353,2026-10-13 04:00,Sales,Email,Low,Resolved,Service Desk,2026-10-13 15:32,72
+354,2026-09-02 23:00,IT,Account Access,Medium,Resolved,Service Desk,2026-09-03 02:01,24
+355,2026-10-11 23:00,Operations,Security,Critical,Resolved,Security Operations,2026-10-12 00:43,4
+356,2026-10-10 20:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-10-11 03:18,24
+357,2026-09-23 15:00,Finance,Account Access,Medium,Resolved,Service Desk,2026-09-23 21:53,24
+358,2026-10-25 14:00,Operations,Account Access,High,Resolved,Service Desk,2026-10-25 16:28,8
+359,2026-09-19 08:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-09-19 17:48,24
+360,2026-09-21 19:00,Sales,Network,Medium,Resolved,Network Operations,2026-09-22 07:24,24
+361,2026-10-27 06:00,Sales,Network,Critical,Resolved,Network Operations,2026-10-27 07:45,4
+362,2026-10-01 00:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-10-01 07:02,24
+363,2026-09-25 04:00,Sales,Account Access,High,Resolved,Service Desk,2026-09-25 04:40,8
+364,2026-09-15 16:00,Operations,Account Access,High,Resolved,Service Desk,2026-09-15 17:21,8
+365,2026-10-27 22:00,Sales,Email,Low,Open,Service Desk,,72
+366,2026-11-25 00:00,Sales,Software,Low,Resolved,Service Desk,2026-11-25 04:08,72
+367,2026-09-26 16:00,Sales,Software,Low,Resolved,Service Desk,2026-09-26 22:06,72
+368,2026-09-11 17:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-09-12 21:36,24
+369,2026-09-04 15:00,IT,Network,Medium,Resolved,Network Operations,2026-09-04 22:31,24
+370,2026-11-26 01:00,Finance,Account Access,Low,Resolved,Service Desk,2026-11-26 01:26,72
+371,2026-11-20 20:00,Operations,Network,Critical,In Progress,Network Operations,,4
+372,2026-10-16 19:00,Operations,Network,Medium,Resolved,Network Operations,2026-10-19 02:51,24
+373,2026-11-06 14:00,Operations,Network,High,Resolved,Network Operations,2026-11-07 06:20,8
+374,2026-11-01 13:00,Customer Support,Account Access,Medium,In Progress,Service Desk,,24
+375,2026-10-03 11:00,Customer Support,Network,Critical,Resolved,Network Operations,2026-10-03 11:49,4
+376,2026-09-04 17:00,Operations,Account Access,High,Resolved,Service Desk,2026-09-04 17:15,8
+377,2026-10-26 13:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-10-26 13:31,24
+378,2026-11-02 14:00,IT,Hardware,High,Resolved,Desktop Support,2026-11-02 18:26,8
+379,2026-09-24 14:00,IT,Network,Medium,Resolved,Network Operations,2026-09-24 23:42,24
+380,2026-11-01 05:00,Finance,Software,Low,Resolved,Service Desk,2026-11-01 16:57,72
+381,2026-09-01 15:00,IT,Email,Medium,In Progress,Service Desk,,24
+382,2026-10-09 00:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-10-09 00:42,24
+383,2026-10-25 20:00,Sales,Email,Low,Resolved,Service Desk,2026-10-27 13:23,72
+384,2026-11-16 13:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-11-16 23:39,24
+385,2026-09-09 13:00,Operations,Network,Critical,Open,Network Operations,,4
+386,2026-11-04 09:00,Sales,Hardware,High,Resolved,Desktop Support,2026-11-05 01:12,8
+387,2026-09-13 21:00,Customer Support,Account Access,Low,Resolved,Service Desk,2026-09-13 22:03,72
+388,2026-11-04 09:00,Sales,Account Access,High,In Progress,Service Desk,,8
+389,2026-11-14 10:00,Sales,Account Access,Low,Resolved,Service Desk,2026-11-14 18:54,72
+390,2026-10-16 14:00,Human Resources,Account Access,Low,Resolved,Service Desk,2026-10-16 17:17,72
+391,2026-09-10 15:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-11 09:24,24
+392,2026-09-05 17:00,Finance,Software,Critical,Resolved,Service Desk,2026-09-05 18:55,4
+393,2026-10-16 13:00,Sales,Software,Low,Open,Service Desk,,72
+394,2026-10-16 06:00,Operations,Account Access,High,Resolved,Service Desk,2026-10-16 06:15,8
+395,2026-09-17 20:00,Sales,Hardware,Medium,In Progress,Desktop Support,,24
+396,2026-11-06 09:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-11-06 19:36,24
+397,2026-11-21 14:00,Finance,Hardware,High,Resolved,Desktop Support,2026-11-22 04:18,8
+398,2026-09-26 11:00,Sales,Network,Low,In Progress,Network Operations,,72
+399,2026-11-14 15:00,Finance,Network,Low,Resolved,Network Operations,2026-11-14 19:46,72
+400,2026-09-12 18:00,Sales,Software,Medium,Resolved,Service Desk,2026-09-13 02:50,24
+401,2026-09-03 10:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-09-03 15:06,24
+402,2026-09-18 10:00,IT,Software,Low,Resolved,Service Desk,2026-09-18 19:11,72
+403,2026-11-10 11:00,Finance,Software,Medium,Resolved,Service Desk,2026-11-10 13:27,24
+404,2026-11-08 21:00,Sales,Email,Medium,Resolved,Service Desk,2026-11-09 05:24,24
+405,2026-10-19 04:00,Customer Support,Email,Medium,In Progress,Service Desk,,24
+406,2026-11-15 22:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-11-16 02:31,24
+407,2026-11-09 19:00,Customer Support,Network,High,Resolved,Network Operations,2026-11-10 02:44,8
+408,2026-10-24 10:00,Customer Support,Hardware,High,Resolved,Desktop Support,2026-10-24 22:53,8
+409,2026-10-05 14:00,Customer Support,Account Access,Medium,Open,Service Desk,,24
+410,2026-11-19 13:00,Operations,Software,Low,Resolved,Service Desk,2026-11-19 18:02,72
+411,2026-10-01 15:00,IT,Hardware,Medium,Resolved,Desktop Support,2026-10-02 22:31,24
+412,2026-09-16 18:00,Finance,Hardware,Low,Resolved,Desktop Support,2026-09-18 14:15,72
+413,2026-10-17 06:00,Human Resources,Software,High,In Progress,Service Desk,,8
+414,2026-09-23 21:00,Human Resources,Software,Low,Resolved,Service Desk,2026-09-24 14:11,72
+415,2026-10-18 07:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-10-18 19:41,24
+416,2026-11-08 02:00,Operations,Account Access,Critical,In Progress,Service Desk,,4
+417,2026-10-19 13:00,Finance,Account Access,Low,In Progress,Service Desk,,72
+418,2026-10-15 21:00,Human Resources,Email,Medium,Resolved,Service Desk,2026-10-16 01:09,24
+419,2026-09-11 00:00,Customer Support,Network,Medium,Resolved,Network Operations,2026-09-12 04:47,24
+420,2026-11-25 05:00,IT,Account Access,Medium,Resolved,Service Desk,2026-11-25 07:19,24
+421,2026-10-09 06:00,Human Resources,Software,Medium,In Progress,Service Desk,,24
+422,2026-09-30 08:00,Customer Support,Email,Low,Resolved,Service Desk,2026-09-30 10:28,72
+423,2026-10-02 13:00,IT,Email,Medium,Resolved,Service Desk,2026-10-02 14:16,24
+424,2026-11-03 18:00,Finance,Account Access,High,Resolved,Service Desk,2026-11-04 00:18,8
+425,2026-09-13 11:00,Operations,Account Access,Low,Resolved,Service Desk,2026-09-13 14:03,72
+426,2026-09-27 01:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-27 07:47,24
+427,2026-10-25 07:00,Customer Support,Account Access,Low,Resolved,Service Desk,2026-10-25 15:53,72
+428,2026-09-11 05:00,Sales,Account Access,Medium,Resolved,Service Desk,2026-09-11 09:39,24
+429,2026-09-16 08:00,Sales,Hardware,Medium,Resolved,Desktop Support,2026-09-16 22:27,24
+430,2026-10-05 08:00,Customer Support,Email,High,Resolved,Service Desk,2026-10-05 11:10,8
+431,2026-09-02 00:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-09-02 00:45,24
+432,2026-10-23 13:00,Sales,Network,Medium,Resolved,Network Operations,2026-10-24 14:05,24
+433,2026-10-28 23:00,Operations,Software,Low,In Progress,Service Desk,,72
+434,2026-09-29 11:00,IT,Email,Medium,Resolved,Service Desk,2026-09-29 17:08,24
+435,2026-09-05 01:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-09-05 01:51,24
+436,2026-09-09 15:00,Operations,Account Access,Low,Resolved,Service Desk,2026-09-09 17:31,72
+437,2026-10-14 11:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-10-14 11:46,24
+438,2026-11-29 03:00,Finance,Software,Low,In Progress,Service Desk,,72
+439,2026-10-05 10:00,Customer Support,Network,Critical,Resolved,Network Operations,2026-10-05 14:12,4
+440,2026-11-25 01:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-11-25 02:21,24
+441,2026-11-24 15:00,Sales,Account Access,Medium,Open,Service Desk,,24
+442,2026-10-10 18:00,Operations,Security,Medium,Resolved,Security Operations,2026-10-11 06:16,24
+443,2026-10-24 16:00,Operations,Account Access,High,Open,Service Desk,,8
+444,2026-11-15 00:00,IT,Account Access,Medium,Resolved,Service Desk,2026-11-15 01:30,24
+445,2026-11-08 15:00,IT,Account Access,Medium,Resolved,Service Desk,2026-11-08 23:03,24
+446,2026-09-29 19:00,Sales,Software,Low,In Progress,Service Desk,,72
+447,2026-11-22 17:00,Customer Support,Software,Low,Resolved,Service Desk,2026-11-22 23:38,72
+448,2026-09-23 15:00,Operations,Hardware,High,Resolved,Desktop Support,2026-09-24 04:10,8
+449,2026-10-09 13:00,IT,Software,Medium,Resolved,Service Desk,2026-10-09 21:37,24
+450,2026-10-13 18:00,Operations,Software,Medium,Resolved,Service Desk,2026-10-14 01:14,24
+451,2026-09-28 02:00,Operations,Hardware,Medium,Resolved,Desktop Support,2026-09-29 05:25,24
+452,2026-10-27 19:00,IT,Account Access,Low,Resolved,Service Desk,2026-10-27 21:17,72
+453,2026-11-18 16:00,Operations,Software,Low,Resolved,Service Desk,2026-11-18 23:08,72
+454,2026-09-01 08:00,Customer Support,Network,Critical,Resolved,Network Operations,2026-09-02 05:22,4
+455,2026-11-18 04:00,IT,Hardware,Low,Resolved,Desktop Support,2026-11-18 21:44,72
+456,2026-11-21 01:00,Customer Support,Hardware,Medium,Resolved,Desktop Support,2026-11-21 08:52,24
+457,2026-10-21 03:00,Operations,Hardware,Low,Open,Desktop Support,,72
+458,2026-11-10 04:00,Sales,Software,Low,In Progress,Service Desk,,72
+459,2026-10-03 20:00,Customer Support,Account Access,Medium,Open,Service Desk,,24
+460,2026-11-17 05:00,Operations,Software,Medium,In Progress,Service Desk,,24
+461,2026-11-22 18:00,IT,Network,High,Open,Network Operations,,8
+462,2026-10-26 06:00,Operations,Hardware,Critical,Open,Desktop Support,,4
+463,2026-10-29 20:00,IT,Hardware,Low,Resolved,Desktop Support,2026-11-02 00:44,72
+464,2026-10-22 08:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-10-22 14:42,24
+465,2026-10-07 02:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-10-07 11:01,24
+466,2026-10-26 08:00,Customer Support,Network,Medium,Resolved,Network Operations,2026-11-01 09:13,24
+467,2026-10-20 03:00,Customer Support,Hardware,Low,Resolved,Desktop Support,2026-10-20 20:06,72
+468,2026-09-10 23:00,Sales,Network,Low,Resolved,Network Operations,2026-09-11 00:07,72
+469,2026-10-21 16:00,Finance,Software,Medium,Resolved,Service Desk,2026-10-22 02:45,24
+470,2026-10-09 14:00,Customer Support,Software,Low,Resolved,Service Desk,2026-10-10 06:38,72
+471,2026-09-09 08:00,IT,Hardware,High,In Progress,Desktop Support,,8
+472,2026-09-03 13:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-09-03 14:20,8
+473,2026-11-03 02:00,Customer Support,Software,Medium,Resolved,Service Desk,2026-11-03 19:32,24
+474,2026-10-01 14:00,IT,Account Access,Critical,Resolved,Service Desk,2026-10-01 14:37,4
+475,2026-09-28 19:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-09-28 20:02,24
+476,2026-10-26 09:00,Operations,Network,Medium,Resolved,Network Operations,2026-10-26 11:08,24
+477,2026-11-01 10:00,Sales,Software,Medium,In Progress,Service Desk,,24
+478,2026-09-28 12:00,Operations,Software,Low,Resolved,Service Desk,2026-09-28 16:10,72
+479,2026-11-01 21:00,Finance,Email,Medium,Resolved,Service Desk,2026-11-02 02:59,24
+480,2026-09-02 20:00,Sales,Hardware,Low,Resolved,Desktop Support,2026-09-04 23:46,72
+481,2026-09-08 03:00,Human Resources,Hardware,High,In Progress,Desktop Support,,8
+482,2026-10-19 14:00,Sales,Software,High,Resolved,Service Desk,2026-10-19 18:38,8
+483,2026-10-21 22:00,Customer Support,Account Access,Medium,In Progress,Service Desk,,24
+484,2026-09-12 12:00,Finance,Software,Low,Resolved,Service Desk,2026-09-13 04:43,72
+485,2026-11-14 14:00,Human Resources,Email,Medium,Resolved,Service Desk,2026-11-14 17:37,24
+486,2026-09-16 06:00,Sales,Account Access,Low,Resolved,Service Desk,2026-09-16 08:08,72
+487,2026-11-09 08:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-11-09 11:40,24
+488,2026-09-09 02:00,Customer Support,Account Access,High,Resolved,Service Desk,2026-09-09 04:56,8
+489,2026-09-16 02:00,Finance,Email,Medium,Resolved,Service Desk,2026-09-16 02:40,24
+490,2026-10-21 16:00,IT,Account Access,Medium,Open,Service Desk,,24
+491,2026-11-04 00:00,IT,Account Access,High,Resolved,Service Desk,2026-11-04 00:16,8
+492,2026-11-07 14:00,Operations,Email,Medium,Resolved,Service Desk,2026-11-08 00:54,24
+493,2026-11-10 18:00,Customer Support,Email,Low,Resolved,Service Desk,2026-11-11 01:14,72
+494,2026-09-20 21:00,Sales,Network,High,Resolved,Network Operations,2026-09-21 03:31,8
+495,2026-10-20 22:00,Human Resources,Account Access,Low,Resolved,Service Desk,2026-10-21 06:48,72
+496,2026-10-11 08:00,Sales,Software,High,Resolved,Service Desk,2026-10-11 11:39,8
+497,2026-10-23 12:00,Human Resources,Account Access,Medium,Resolved,Service Desk,2026-10-23 12:29,24
+498,2026-11-14 18:00,Finance,Hardware,Medium,Resolved,Desktop Support,2026-11-15 08:09,24
+499,2026-10-23 11:00,Operations,Account Access,Medium,Resolved,Service Desk,2026-10-23 11:15,24
+500,2026-10-04 20:00,Finance,Email,Low,Resolved,Service Desk,2026-10-04 21:08,72
